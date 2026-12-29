@@ -1,0 +1,16 @@
+PlanetCreator
+Copyright (c) 2026 Claudia50Leo. Alle Rechte vorbehalten. All rights reserved.
+
+Erlaubt ist, das Spiel auf der offiziellen Seite kostenlos zu spielen.
+
+Ohne vorherige schriftliche Erlaubnis ist nicht erlaubt:
+- das Spiel oder Teile davon zu kopieren und anderswo zu veröffentlichen
+- das Spiel zu verändern oder eigene Fassungen daraus zu machen
+- das Spiel zu verkaufen oder als eigenes Werk auszugeben
+
+Playing the game on its official page is free of charge. Copying, modifying,
+republishing or selling the game or parts of it is not permitted without prior
+written permission.
+
+Für fremde Inhalte (siehe README.md) gelten die Rechte und Lizenzen ihrer Urheber.
+Third-party content (see README.md) remains under the rights and licences of its owners.
